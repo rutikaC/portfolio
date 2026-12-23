@@ -1,3 +1,6 @@
+import Footer from "./components/Footer"
+import Header from "./components/Header"
+import HeroSection from "./components/HeroSection"
 
 
 function App() {
@@ -5,7 +8,9 @@ function App() {
 
   return (
     <div>
-      <h1>My portfolio</h1>
+       <Header/>
+       <HeroSection/>
+       <Footer/>
     </div>
   )
 }
